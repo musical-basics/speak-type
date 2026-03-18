@@ -8,18 +8,32 @@
 
 /* Begin PBXBuildFile section */
 		4402B1712F6B3E9D00F171C5 /* SpeakTypeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4402B1702F6B3E9D00F171C5 /* SpeakTypeApp.swift */; };
-		4402B1732F6B3E9D00F171C5 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4402B1722F6B3E9D00F171C5 /* ContentView.swift */; };
 		4402B1752F6B3E9E00F171C5 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 4402B1742F6B3E9E00F171C5 /* Assets.xcassets */; };
 		4402B1782F6B3E9E00F171C5 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 4402B1772F6B3E9E00F171C5 /* Preview Assets.xcassets */; };
+		AA00000100000001AABBCC01 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000200000001AABBCC01 /* AppState.swift */; };
+		AA00000100000002AABBCC01 /* PermissionsManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000200000002AABBCC01 /* PermissionsManager.swift */; };
+		AA00000100000003AABBCC01 /* HotkeyManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000200000003AABBCC01 /* HotkeyManager.swift */; };
+		AA00000100000004AABBCC01 /* AudioManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000200000004AABBCC01 /* AudioManager.swift */; };
+		AA00000100000005AABBCC01 /* WhisperManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000200000005AABBCC01 /* WhisperManager.swift */; };
+		AA00000100000006AABBCC01 /* TextInjector.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000200000006AABBCC01 /* TextInjector.swift */; };
+		AA00000100000007AABBCC01 /* AppCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000200000007AABBCC01 /* AppCoordinator.swift */; };
+		AA00000100000008AABBCC01 /* MenuView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA00000200000008AABBCC01 /* MenuView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		4402B16D2F6B3E9D00F171C5 /* SpeakType.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SpeakType.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		4402B1702F6B3E9D00F171C5 /* SpeakTypeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeakTypeApp.swift; sourceTree = "<group>"; };
-		4402B1722F6B3E9D00F171C5 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		4402B1742F6B3E9E00F171C5 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		4402B1772F6B3E9E00F171C5 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
 		4402B1792F6B3E9E00F171C5 /* SpeakType.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = SpeakType.entitlements; sourceTree = "<group>"; };
+		AA00000200000001AABBCC01 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		AA00000200000002AABBCC01 /* PermissionsManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PermissionsManager.swift; sourceTree = "<group>"; };
+		AA00000200000003AABBCC01 /* HotkeyManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotkeyManager.swift; sourceTree = "<group>"; };
+		AA00000200000004AABBCC01 /* AudioManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioManager.swift; sourceTree = "<group>"; };
+		AA00000200000005AABBCC01 /* WhisperManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WhisperManager.swift; sourceTree = "<group>"; };
+		AA00000200000006AABBCC01 /* TextInjector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextInjector.swift; sourceTree = "<group>"; };
+		AA00000200000007AABBCC01 /* AppCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppCoordinator.swift; sourceTree = "<group>"; };
+		AA00000200000008AABBCC01 /* MenuView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -53,7 +67,10 @@
 			isa = PBXGroup;
 			children = (
 				4402B1702F6B3E9D00F171C5 /* SpeakTypeApp.swift */,
-				4402B1722F6B3E9D00F171C5 /* ContentView.swift */,
+				AA00000300000001AABBCC01 /* Models */,
+				AA00000300000002AABBCC01 /* Managers */,
+				AA00000300000003AABBCC01 /* Views */,
+				AA00000300000004AABBCC01 /* Utils */,
 				4402B1742F6B3E9E00F171C5 /* Assets.xcassets */,
 				4402B1792F6B3E9E00F171C5 /* SpeakType.entitlements */,
 				4402B1762F6B3E9E00F171C5 /* Preview Content */,
@@ -67,6 +84,42 @@
 				4402B1772F6B3E9E00F171C5 /* Preview Assets.xcassets */,
 			);
 			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		AA00000300000001AABBCC01 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				AA00000200000001AABBCC01 /* AppState.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		AA00000300000002AABBCC01 /* Managers */ = {
+			isa = PBXGroup;
+			children = (
+				AA00000200000002AABBCC01 /* PermissionsManager.swift */,
+				AA00000200000003AABBCC01 /* HotkeyManager.swift */,
+				AA00000200000004AABBCC01 /* AudioManager.swift */,
+				AA00000200000005AABBCC01 /* WhisperManager.swift */,
+				AA00000200000006AABBCC01 /* TextInjector.swift */,
+				AA00000200000007AABBCC01 /* AppCoordinator.swift */,
+			);
+			path = Managers;
+			sourceTree = "<group>";
+		};
+		AA00000300000003AABBCC01 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				AA00000200000008AABBCC01 /* MenuView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		AA00000300000004AABBCC01 /* Utils */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Utils;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -139,8 +192,15 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				4402B1732F6B3E9D00F171C5 /* ContentView.swift in Sources */,
 				4402B1712F6B3E9D00F171C5 /* SpeakTypeApp.swift in Sources */,
+				AA00000100000001AABBCC01 /* AppState.swift in Sources */,
+				AA00000100000002AABBCC01 /* PermissionsManager.swift in Sources */,
+				AA00000100000003AABBCC01 /* HotkeyManager.swift in Sources */,
+				AA00000100000004AABBCC01 /* AudioManager.swift in Sources */,
+				AA00000100000005AABBCC01 /* WhisperManager.swift in Sources */,
+				AA00000100000006AABBCC01 /* TextInjector.swift in Sources */,
+				AA00000100000007AABBCC01 /* AppCoordinator.swift in Sources */,
+				AA00000100000008AABBCC01 /* MenuView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -200,7 +260,7 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
-				MACOSX_DEPLOYMENT_TARGET = 14.3;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -257,7 +317,7 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
-				MACOSX_DEPLOYMENT_TARGET = 14.3;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = macosx;
@@ -279,7 +339,10 @@
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSUIElement = YES;
+				INFOPLIST_KEY_NSAppleEventsUsageDescription = "SpeakType needs Accessibility permission to paste transcribed text into other applications.";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "SpeakType needs microphone access to record your voice for offline dictation.";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
@@ -306,7 +369,10 @@
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSUIElement = YES;
+				INFOPLIST_KEY_NSAppleEventsUsageDescription = "SpeakType needs Accessibility permission to paste transcribed text into other applications.";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "SpeakType needs microphone access to record your voice for offline dictation.";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
